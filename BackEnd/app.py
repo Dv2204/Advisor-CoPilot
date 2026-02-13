@@ -1,12 +1,9 @@
 import streamlit as st, tempfile, os
 
 from portfolio_data import portfolio_data
-from news_loader import load_news
 from prompt_builder import build_prompt
 from ai_client import get_ai_client
 from ai_analysis import run_ai, extract_json_safe
-from dataframes import fund_df, summary_df, rebalance_df, news_df
-from charts import allocation_pie, risk_return, rebalance_bar, risk_gauge
 from test import dump_to_ts
 from pathlib import Path
 
